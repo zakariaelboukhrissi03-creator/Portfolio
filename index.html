@@ -18,87 +18,86 @@
         class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">
         Ga naar de inhoud
     </a>
+
     <div>
-        <div>
-            <header class="flex flex-wrap items-center justify-between gap-4">
+        <header class="flex flex-wrap items-center justify-between gap-4">
 
 
-                <a href="index.html"
-                    class="flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700">
-                    <img src="fotos/gemini-svg.svg" alt="Logo" width="280" height="100" class="h-10 w-auto" />
+            <a href="index.html"
+                class="flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700">
+                <img src="fotos/gemini-svg.svg" alt="Logo" width="280" height="100" class="h-10 w-auto" />
 
-                </a>
-
-
-                <input type="checkbox" id="menu-knop" class="peer sr-only" />
+            </a>
 
 
-                <label for="menu-knop"
-                    class="cursor-pointer rounded-lg border border-white px-3 py-2 text-white peer-focus-visible:outline-2 md:hidden flex items-center gap-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6"
-                        aria-hidden="true">
-                        <line x1="4" x2="20" y1="12" y2="12" />
-                        <line x1="4" x2="20" y1="6" y2="6" />
-                        <line x1="4" x2="20" y1="18" y2="18" />
-                    </svg>
-                    <span>Menu</span>
-                </label>
+            <input type="checkbox" id="menu-knop" class="peer sr-only" />
 
 
-                <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <label for="menu-knop"
+                class="cursor-pointer rounded-lg border border-white px-3 py-2 text-white peer-focus-visible:outline-2 md:hidden flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true">
+                    <line x1="4" x2="20" y1="12" y2="12" />
+                    <line x1="4" x2="20" y1="6" y2="6" />
+                    <line x1="4" x2="20" y1="18" y2="18" />
+                </svg>
+                <span>Menu</span>
+            </label>
 
-                    <ul class="flex flex-col gap-2 pt-4 md:flex-row md:gap-4">
-                        <li>
-                            <a class="block px-4 py-2 rounded-lg bg-orange-500 text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                                aria-current="page" href="index.html">Home</a>
-                        </li>
-                        <li>
-                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
-                                href="portfolio.html">Portfolio</a>
-                        </li>
-                        <li>
-                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
-                                href="project.html">Projecten</a>
-                        </li>
-                        <li>
-                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
-                                href="contact.html">Contact</a>
-                        </li>
-                    </ul>
-                </nav>
 
-            </header>
-        </div>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
 
-        <div class="grid grid-cols-1 md:grid-cols-3">
-            <main id="inhoud" class="md:col-span-2">
-                <section>
+                <ul class="flex flex-col gap-2 pt-4 md:flex-row md:gap-4">
+                    <li>
+                        <a class="block px-4 py-2 rounded-lg bg-orange-500 text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                            aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                            href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li>
+                        <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                            href="project.html">Projecten</a>
+                    </li>
+                    <li>
+                        <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                            href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </nav>
 
-                    <h1 class="text-2xl font-bold py-4">Portfolio Zakaria El Boukhrissi</h1>
-                    <div class="flex items-center gap-4">
-                        <figure>
-                            <img src="fotos/elboukhrissi-zakaria.png" alt="Portretfoto van Zakaria El Boukhrissi"
-                                width="600" height="600" class="size-24 rounded-full object-cover" />
-                        </figure>
+        </header>
+    </div>
 
-                    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <main id="inhoud" class="md:col-span-2">
+            <section>
 
-        </div>
-        <p class="py-2">Ik ben Zakaria. Ik ben 23 jaar en geobsedeerd door IT. Mijn passie begon op mijn
-            achtste met
-            Minecraft. Vandaag duik ik in virtuele werelden met de Meta Quest 3S. De snelle vooruitgang in
-            hardware en software fascineert mij enorm. Stilzitten is geen optie want ik wil vooroplopen in
-            de digitale evolutie. Met mijn IT-opleiding ontrafel ik alles van de kleinste chip tot de
-            slimste software. Ik wil niet alleen technologie gebruiken. Ik wil exact snappen hoe het achter
-            de schermen werkt.</p>
+                <h1 class="text-2xl font-bold py-4">Portfolio Zakaria El Boukhrissi</h1>
+                <div class="flex items-center gap-4">
+                    <figure>
+                        <img src="fotos/elboukhrissi-zakaria.png" alt="Portretfoto van Zakaria El Boukhrissi"
+                            width="600" height="600" class="size-24 rounded-full object-cover" />
+                    </figure>
+
+                </div>
+
+
+                <p class="py-2">Ik ben Zakaria. Ik ben 23 jaar en geobsedeerd door IT. Mijn passie begon op mijn
+                    achtste met
+                    Minecraft. Vandaag duik ik in virtuele werelden met de Meta Quest 3S. De snelle vooruitgang in
+                    hardware en software fascineert mij enorm. Stilzitten is geen optie want ik wil vooroplopen in
+                    de digitale evolutie. Met mijn IT-opleiding ontrafel ik alles van de kleinste chip tot de
+                    slimste software. Ik wil niet alleen technologie gebruiken. Ik wil exact snappen hoe het achter
+                    de schermen werkt.</p>
 
 
 
-        <a class="bg-blue-500 inline-flex border border-black-200 px-4 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700"
-            href="project.html">mijn
-            werk</a>
-        </section>
+                <a class="bg-blue-500 inline-flex border border-black-200 px-4 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700"
+                    href="project.html">mijn
+                    werk</a>
+            </section>
         </main>
 
         <aside class="md:col-span-1">
@@ -162,6 +161,8 @@
 
         </aside>
     </div>
+
+
 
     <footer class="flex justify-between">
         <p>Zakaria El Boukhrissi</p>
