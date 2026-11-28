@@ -3,14 +3,21 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Stuur zakaria el boukhrissi een bericht over een stage, een
         project of een vraag.">
-    <title>Portfolio - Zakaria El Boukhrissi</title>
+    <title>Contact - Zakaria El Boukhrissi</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/contact-kaart.js"></script>
+    <script defer src="js/menu.js"></script>
 </head>
 
 
@@ -51,26 +58,32 @@
 
 
                 <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-
                     <ul class="flex flex-col gap-2 pt-4 md:flex-row md:gap-4">
                         <li>
-                            <a class="block px-4 py-2 rounded-full text-white 
-                                focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700
-                             hover:bg-orange-500" href="index.html">Home</a>
+                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                                href="index.html">Home</a>
+                        </li>
+                        <li class="group relative">
+                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                                href="portfolio.html">Portfolio</a>
+                            <ul
+                                class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
+                                <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                        href="project-webwizz.html">WebWizz</a></li>
+                                <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                        href="project-2.html">Thuisnetwerk met VLAN's</a></li>
+                                <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                        href="project-3.html">Netwerkschema voor een klein kantoor</a></li>
+                                <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                        href="project-4.html">Project 4</a></li>
+                                <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                        href="project-5.html">Project 5</a></li>
+                                <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                                        href="project-6.html">Project 6</a></li>
+                            </ul>
                         </li>
                         <li>
-                            <a class="block px-4 py-2 rounded-full text-white 
-                                focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700
-                                     hover:bg-orange-500" href="portfolio.html">Portfolio</a>
-                        </li>
-                        <li>
-                            <a class="block px-4 py-2 rounded-full text-white 
-                            focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700
-                                hover:bg-orange-500" href="project.html">Projecten</a>
-                        </li>
-                        <li>
-                            <a class="block px-4 py-2 rounded-lg bg-orange-500 text-white font-semibold 
-                            focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                            <a class="block px-4 py-2 rounded-lg bg-orange-500 text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                                 aria-current="page" href="contact.html">Contact</a>
                         </li>
                     </ul>
@@ -178,6 +191,8 @@
 
 
                 </div>
+                <h2 class="text-xl font-bold mt-6 mb-2">Hier vind je me</h2>
+                <div id="kaart" class="relative z-0 h-64 rounded-lg"></div>
 
 
 
