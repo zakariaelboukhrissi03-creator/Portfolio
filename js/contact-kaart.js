@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const kaartEl = document.getElementById("kaart");
     if (!kaartEl || typeof L === "undefined") return;
 
-    // Coördinaten (standaard Antwerpen / AP Hogeschool - pas gerust aan naar jouw locatie)
+
     const lat = 51.1761;
     const lng = 4.3484;
 
