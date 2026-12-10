@@ -1,14 +1,18 @@
 body {
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+html.dark body {
     background-color: #020617;
-    color: rgb(235, 225, 225);
+    color: #f1f5f9;
 }
 
 header,
 main,
 aside,
 footer {
-    background-color: #0f172a;
     border: 4px solid #f97316;
     border-radius: 16px;
     padding: 16px;

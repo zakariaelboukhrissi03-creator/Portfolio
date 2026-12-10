@@ -10,14 +10,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="fotos/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/dark-mode.js"></script>
     <script defer src="js/contact-kaart.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
 
 
@@ -36,9 +41,18 @@
 
                 <a href="index.html"
                     class="flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700">
-                    <img src="fotos/gemini-svg.svg" alt="Logo" width="280" height="100" class="h-10 w-auto" />
+                    <img src="fotos/gemini-logo.svg" alt="Logo" width="280" height="100" class="h-10 w-auto" />
 
                 </a>
+                <button type="button" id="modus-knop"
+                    class="rounded-lg bg-gray-200 p-2 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5"
+                        aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                    </svg>
+                    <span class="sr-only" data-modus-tekst>Donkere modus</span>
+                </button>
 
 
                 <input type="checkbox" id="menu-knop" class="peer sr-only" />
@@ -60,20 +74,20 @@
                 <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                     <ul class="flex flex-col gap-2 pt-4 md:flex-row md:gap-4">
                         <li>
-                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                            <a class="block px-4 py-2 rounded-full text-slate-900 hover:text-white dark:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
                                 href="index.html">Home</a>
                         </li>
                         <li class="group relative">
-                            <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                            <a class="block px-4 py-2 rounded-full text-slate-900 hover:text-white dark:text-white  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
                                 href="portfolio.html">Portfolio</a>
                             <ul
                                 class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
                                 <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                                         href="project-webwizz.html">WebWizz</a></li>
                                 <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                                        href="project-2.html">Thuisnetwerk met VLAN's</a></li>
+                                        href="project-2.html">project 2</a></li>
                                 <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                                        href="project-3.html">Netwerkschema voor een klein kantoor</a></li>
+                                        href="project-3.html">project 3</a></li>
                                 <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                                         href="project-4.html">Project 4</a></li>
                                 <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
@@ -83,7 +97,7 @@
                             </ul>
                         </li>
                         <li>
-                            <a class="block px-4 py-2 rounded-lg bg-orange-500 text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                            <a class="block px-4 py-2 bg-orange-500 rounded-full text-slate-900 hover:text-white dark:text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                                 aria-current="page" href="contact.html">Contact</a>
                         </li>
                     </ul>
@@ -103,6 +117,14 @@
                         Velden met een <span class="text-red-700">*</span> zijn verplicht.
                     </p>
                     <form name="contact" method="POST" data-netlify="true">
+                        <label for="voornaam" class="block font-medium">voornaam <span class="text-red-700"
+                                aria-hidden="true">*</span></label>
+                        <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required
+                            class="mt-1 w-full rounded-lg border border-gray-400  px-3 py-2">
+                        <label for="achternaam" class="block font-medium">achternaam <span class="text-red-700"
+                                aria-hidden="true">*</span></label>
+                        <input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required
+                            class="mt-1 w-full rounded-lg border border-gray-400  px-3 py-2">
                         <label for="mail" class="block font-medium">
                             e-mail
                             <span class="text-red-700" aria-hidden="true">*</span>
@@ -164,34 +186,13 @@
                 <div>
 
                     <h2 class="text-xl font-bold mb-4">
-                        Contacteer mij
+                        In deze regio kunt u mij vinden.
                     </h2>
-
-                    <p class="mb-4 leading-relaxed">
-                        Heb je een dringende vraag of wil je iets snel bespreken?
-
-                    </p>
-
-                    <div class="bg-blue-950 p-4 rounded-lg mb-4">
-
-                        <h3 class="font-bold mb-2">
-                            0412345678
-                        </h3>
-
-
-
-                    </div>
-
-                    <a href="#" class="block bg-blue-600 text-white
-                            px-4 py-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700
-                            no-underline hover:bg-blue-700">
-                        Bel mij
-                    </a>
 
 
 
                 </div>
-                <h2 class="text-xl font-bold mt-6 mb-2">Hier vind je me</h2>
+
                 <div id="kaart" class="relative z-0 h-64 rounded-lg"></div>
 
 
@@ -200,9 +201,9 @@
             </aside>
         </div>
 
-        <footer class="flex justify-between">
+        <footer class="flex justify-between py-4">
+            <p>&copy; <span data-jaar>2026</span></p>
             <p>Zakaria El Boukhrissi</p>
-            <p>&copy;2026</p>
         </footer>
     </div>
 

@@ -2,42 +2,42 @@
     {
         "titel": "WebWiz",
         "samenvatting": "Een kleine webserver op een Raspberry Pi die mijn eerste website toont.",
-        "afbeelding": "fotos/gemini-svg-(2).svg",
+        "afbeelding": "fotos/gemini-2.svg",
         "alt": "Een Raspberry Pi met een netwerkkabel",
         "link": "project-webwizz.html"
     },
     {
         "titel": "Thuisnetwerk met VLAN's",
         "samenvatting": "Mijn thuisnetwerk, verdeeld in aparte VLAN's voor computers, gasten en slimme apparaten.",
-        "afbeelding": "fotos/gemini-svg-(2).svg",
+        "afbeelding": "fotos/gemini-2.svg",
         "alt": "Schema van een thuisnetwerk met drie VLAN's",
         "link": "project-2.html"
     },
     {
         "titel": "Netwerkschema voor een klein kantoor",
         "samenvatting": "Een schema van de apparaten en kabels in een kantoor met tien werkplekken.",
-        "afbeelding": "fotos/gemini-svg-(2).svg",
+        "afbeelding": "fotos/gemini-2.svg",
         "alt": "Een netwerkschema met een router, twee switches en tien computers",
         "link": "project-3.html"
     },
     {
         "titel": "Project 4",
         "samenvatting": "De nieuwste projecten komen weldra online",
-        "afbeelding": "fotos/gemini-svg-(2).svg",
+        "afbeelding": "fotos/gemini-2.svg",
         "alt": "Nog geen afbeelding beschikbaar",
         "link": "project-4.html"
     },
     {
         "titel": "Project 5",
         "samenvatting": "De nieuwste projecten komen weldra online",
-        "afbeelding": "fotos/gemini-svg-(2).svg",
+        "afbeelding": "fotos/gemini-2.svg",
         "alt": "Nog geen afbeelding beschikbaar",
         "link": "project-5.html"
     },
     {
         "titel": "Project 6",
         "samenvatting": "De nieuwste projecten komen weldra online",
-        "afbeelding": "fotos/gemini-svg-(2).svg",
+        "afbeelding": "fotos/gemini-2.svg",
         "alt": "Nog geen afbeelding beschikbaar",
         "link": "project-6.html"
     }

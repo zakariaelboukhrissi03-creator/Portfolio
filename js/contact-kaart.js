@@ -1,20 +1,19 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const kaartEl = document.getElementById("kaart");
-    if (!kaartEl || typeof L === "undefined") return;
+const kaart = L.map("kaart").setView([51.1761, 4.3484], 10);
+
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers'
+}).addTo(kaart);
 
 
-    const lat = 51.1761;
-    const lng = 4.3484;
-
-    const map = L.map("kaart").setView([lat, lng], 15);
-
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: "&copy; OpenStreetMap-bijdragers",
-    }).addTo(map);
-
-    L.marker([lat, lng])
-        .addTo(map)
-        .bindPopup("Zakaria El Boukhrissi")
-        .openPopup();
+const logo = L.icon({
+    iconUrl: "fotos/icon.svg",
+    iconSize: [48, 48],
+    iconAnchor: [24, 24],
+    popupAnchor: [0, -26]
 });
+
+L.marker([51.1761, 4.3484], { icon: logo, alt: "Locatie Zakaria El Boukhrissi", title: "Zakaria El Boukhrissi" })
+    .addTo(kaart)
+    .bindPopup("Zakaria El Boukhrissi")
+    .openPopup();

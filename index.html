@@ -12,8 +12,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <script defer src="js/dark-mode.js"></script>
     <script defer src="js/menu.js"></script>
     <script defer src="js/ip-adres.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
 
 <body class="max-w-6xl mx-auto px-4">
@@ -28,16 +33,24 @@
 
             <a href="index.html"
                 class="flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700">
-                <img src="fotos/gemini-svg.svg" alt="Logo" width="280" height="100" class="h-10 w-auto" />
+                <img src="fotos/gemini-logo.svg" alt="Logo" width="280" height="100" class="h-10 w-auto" />
 
             </a>
+            <button type="button" id="modus-knop"
+                class="rounded-lg bg-gray-200 p-2 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                </svg>
+                <span class="sr-only" data-modus-tekst>Donkere modus</span>
+            </button>
 
 
             <input type="checkbox" id="menu-knop" class="peer sr-only" />
 
 
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-white px-3 py-2 text-white peer-focus-visible:outline-2 md:hidden flex items-center gap-2">
+                class="cursor-pointer rounded-lg border-slate-900 px-3 py-2 text-slate-900 dark:border-white dark:text-white peer-focus-visible:outline-2 md:hidden flex items-center gap-2">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true">
                     <line x1="4" x2="20" y1="12" y2="12" />
@@ -51,20 +64,20 @@
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col gap-2 pt-4 md:flex-row md:gap-4">
                     <li>
-                        <a class="block px-4 py-2 rounded-lg bg-orange-500 text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                        <a class="block px-4 py-2 bg-orange-500 rounded-full text-slate-900 hover:text-white dark:text-white focus-visible font-semibold  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                             aria-current="page" href="index.html">Home</a>
                     </li>
                     <li class="group relative">
-                        <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                        <a class="block px-4 py-2 rounded-full text-slate-900 hover:text-white dark:text-white focus-visible focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
                             href="portfolio.html">Portfolio</a>
                         <ul
                             class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
                             <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                                     href="project-webwizz.html">WebWizz</a></li>
                             <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                                    href="project-2.html">Thuisnetwerk met VLAN's</a></li>
+                                    href="project-2.html">project 2</a></li>
                             <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                                    href="project-3.html">Netwerkschema voor een klein kantoor</a></li>
+                                    href="project-3.html">project 3</a></li>
                             <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                                     href="project-4.html">Project 4</a></li>
                             <li><a class="block rounded px-3 py-2 text-gray-900 hover:bg-orange-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
@@ -74,7 +87,7 @@
                         </ul>
                     </li>
                     <li>
-                        <a class="block px-4 py-2 rounded-full text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
+                        <a class="block px-4 py-2 rounded-full text-slate-900 hover:text-white dark:text-white focus-visible focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 hover:bg-orange-500"
                             href="contact.html">Contact</a>
                     </li>
                 </ul>
@@ -90,21 +103,47 @@
                 <h1 class="text-2xl font-bold py-4">Portfolio Zakaria El Boukhrissi</h1>
                 <div class="flex items-center gap-4">
                     <figure>
-                        <img src="fotos/elboukhrissi-zakaria.png" alt="Portretfoto van Zakaria El Boukhrissi"
+                        <img src="fotos/elboukhrissi-zakaria.jpg" alt="Portretfoto van Zakaria El Boukhrissi"
                             width="600" height="600" class="size-24 rounded-full object-cover" />
                     </figure>
 
                 </div>
 
 
-                <p class="py-2 p-4">Ik ben Zakaria. Ik ben 23 jaar en geobsedeerd door IT. Mijn passie begon op mijn
-                    achtste met
-                    Minecraft. Vandaag duik ik in virtuele werelden met de Meta Quest 3S. De snelle vooruitgang in
-                    hardware en software fascineert mij enorm. Stilzitten is geen optie want ik wil vooroplopen in
-                    de digitale evolutie. Met mijn IT-opleiding ontrafel ik alles van de kleinste chip tot de
-                    slimste software. Ik wil niet alleen technologie gebruiken. Ik wil exact snappen hoe het achter
-                    de schermen werkt.</p>
-                <section class="mt-4 py-2 px-4   max-w-xs rounded-lg border border-gray-700 bg-blue-950">
+                <p class="py-2 p-4">Ik ben Zakaria El Boukhrissi en ik ben een 23-jarige student met een onstuitbare
+                    passie voor alles wat met IT te maken heeft. Mijn fascinatie voor de digitale wereld begon al op
+                    mijn achtste toen ik voor het eerst kennismaakte met Minecraft. Wat voor anderen gewoon een
+                    spelletje was om blokjes te stapelen opende voor mij een compleet nieuw universum. Ik wilde meteen
+                    weten hoe die werelden tot stand kwamen en hoe servers precies draaiden. Al op jonge leeftijd merkte
+                    ik dat ik niet alleen wilde spelen maar ook wilde begrijpen hoe je met techniek je eigen regels kon
+                    bouwen.
+                </p>
+                <p class="py-2 p-4">Vandaag de dag verken ik die digitale grenzen op een heel ander niveau door in
+                    virtuele werelden te
+                    duiken met de Meta Quest 3S. De razendsnelle vooruitgang in zowel hardware als software fascineert
+                    mij enorm en blijft mij elke dag opnieuw inspireren. In een sector waar innovaties elkaar in
+                    sneltreinvaart opvolgen is stilzitten voor mij absoluut geen optie. Ik wil niet aan de zijlijn staan
+                    toekijken maar actief meebouwen en vooroplopen in de digitale evolutie. </p>
+
+
+                <p class="py-2 p-4">Met mijn IT-opleiding krijg ik de kans om die honger naar kennis om te zetten in de
+                    praktijk. Ik
+                    vind het geweldig om systemen tot op het bot te ontrafelen van de kleinste fysieke chip en
+                    netwerkstructuren tot de slimste software en code. Voor mij is het niet genoeg om technologie alleen
+                    maar te gebruiken als eindgebruiker. Ik wil exact snappen hoe alles achter de schermen werkt en
+                    waarom bepaalde technische keuzes worden gemaakt. Zo leer ik hoe ik zelf oplossingen kan ontwikkelen
+                    die stabiel en toekomstgericht zijn.</p>
+
+
+                <p class="py-2 p-4">Die combinatie van nieuwsgierigheid en doorzettingsvermogen neem ik mee in elk
+                    project dat ik
+                    aanpak. Of ik nu bezig ben met het bouwen van webapplicaties of het onderzoeken van netwerken en
+                    nieuwe hardware ik zoek altijd naar manieren om mezelf verder uit te dagen. Op deze portfoliopagina
+                    krijg je een inkijkje in mijn groei en de technische vaardigheden waar ik met veel enthousiasme aan
+                    werk. Neem gerust een kijkje bij mijn werk om te ontdekken waar ik op dit moment mee bezig ben en
+                    hoe ik mijn passie voor IT tot leven breng.</p>
+                <section
+                    class="py-2 px-4 rounded-lg bg-orange-50 border border-orange-200 dark:bg-blue-950 dark:border-slate-800">
                     <h2 class="text-sm font-bold mb-2">Netwerkinfo</h2>
                     <p class="text-sm mb-1">Jouw publieke IP-adres</p>
                     <p id="ip-adres" role="status" class="text-sm font-bold">IP-adres ophalen...</p>
@@ -119,9 +158,8 @@
         </main>
 
         <aside class="md:col-span-1">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="lucide lucide-send preview-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true">
                 <path
                     d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
                 <path d="m21.854 2.147-10.94 10.939" />
@@ -137,7 +175,9 @@
                 Je kunt mij terugvinden op LinkedIn.
             </p>
 
-            <div class="bg-blue-950 p-4 rounded-lg mb-4">
+            <div
+                class="p-4 rounded-lg mb-4 bg-orange-50 border border-orange-200 dark:bg-blue-950 dark:border-slate-800">
+
 
                 <h3 class="font-bold mb-2">
                     LinkedIn
@@ -154,7 +194,8 @@
 
             </div>
 
-            <div class="bg-blue-950 p-4 rounded-lg">
+            <div
+                class="mt-20 p-4 rounded-lg bg-orange-50 border border-orange-200 dark:bg-blue-950 dark:border-slate-800">
 
                 <h3 class="font-bold mt-4">
                     Contact
@@ -182,9 +223,9 @@
 
 
 
-    <footer class="flex justify-between">
+    <footer class="flex justify-between py-4">
+        <p>&copy; <span data-jaar>2026</span></p>
         <p>Zakaria El Boukhrissi</p>
-        <p>&copy;2026</p>
     </footer>
     </div>
 
